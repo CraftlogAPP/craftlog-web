@@ -40,6 +40,7 @@ Für Handwerk und Hobby.
 - Kann ich meine Aufträge auch am Computer sehen? Ja, im Dexware-Dashboard im Browser: alle Aufträge mit Terminen, Stunden und Kosten.
 - Wo werden meine Projekte gespeichert? Projekte liegen auf deinem Gerät und werden mit Konto zusätzlich synchronisiert. Wie und wo, steht in der Datenschutzerklärung.
 - Kann ich ein Projekt mit anderen teilen? Ja. Du teilst eine Kurzfassung (Titel, Fortschritt, Schritte, Stunden) oder die Einkaufsliste als Text, etwa per Messenger an Kunden oder Familie.
+- In welchen Sprachen gibt es CraftDex? In 15 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Spanisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch. Die App richtet sich nach der Sprache deines Handys. Ändern kannst du sie unter „Mehr“ → „Sprache“.
 - Alle Antworten: https://craftdex.dexware.app/#faq
 
 ## Seiten
