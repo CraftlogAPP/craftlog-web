@@ -61,3 +61,4 @@ Für Handwerk und Hobby.
 - [Impressum](https://craftdex.dexware.app/impressum.html)
 - [Datenschutz](https://craftdex.dexware.app/datenschutz.html)
 - [AGB](https://craftdex.dexware.app/agb.html)
+- [AVV](https://craftdex.dexware.app/avv.html)
